@@ -15,3 +15,10 @@ An expired link is rejected
 A link works only once
 The old password stops working after the reset
 The page doesn't reveal whether an email is registered
+
+
+Problem: Ubuntu on WSL failed with 0x80040321.
+Cause: The WSL feature wasn't active because Windows updates were pending.
+Fix: Installed the updates and restarted.
+Lesson: Look up the exact error code before reinstalling anything
+
