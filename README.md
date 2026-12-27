@@ -17,6 +17,10 @@ The old password stops working after the reset
 The page doesn't reveal whether an email is registered
 
 
+"When a server powers on, the firmware checks the hardware and finds the boot disk. The bootloader, usually GRUB, loads the Linux kernel. The kernel starts, sets up the hardware and mounts the root file system. Then it starts systemd as PID 1, and systemd starts the services that are enabled.
+
+In a lab, I created a systemd service for a small Python app. It ran as a limited user, restarted after a crash and came back by itself after a restart. If a service doesn't come up, I check systemctl status, then the logs with journalctl -u."
+
 Problem: Ubuntu on WSL failed with 0x80040321.
 Cause: The WSL feature wasn't active because Windows updates were pending.
 Fix: Installed the updates and restarted.
